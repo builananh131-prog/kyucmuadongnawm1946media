@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  --font-serif: "Lora", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+    background-color: #FBF9F5;
+    color: #1C1917;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  .dark body {
+    background-color: #141210;
+    color: #F5F0E6;
+  }
+}
+
+.font-editorial {
+  font-family: 'Playfair Display', 'Lora', Georgia, serif;
+}
+
+.font-news {
+  font-family: 'Lora', Georgia, serif;
+}
+
+.font-monument {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* Custom scrollbar for light and dark museum archive feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F4EFE6;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4CBBD;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B8AC9C;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #1C1917;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #443D35;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #5C5349;
+}

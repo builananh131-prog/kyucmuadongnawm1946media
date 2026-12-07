@@ -1,0 +1,6 @@
+{
+  "name": "Ký Ức 1946: Di Tích Toàn Quốc Kháng Chiến",
+  "description": "Phóng sự ảnh tương tác đa phương tiện về các địa danh lịch sử gắn liền với Ngày Toàn quốc kháng chiến 1946, sẵn sàng tích hợp trên OneCMS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
